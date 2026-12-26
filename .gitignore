@@ -1,0 +1,48 @@
+# Скомпилированные файлы и артефакты сборки
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+**/build/
+
+# Локальные настройки и кэш Gradle
+.gradle/
+**/gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Локальные пути SDK и секреты
+local.properties
+
+# Android Studio / IntelliJ IDEA (исключаем персональные настройки IDE)
+.idea/*
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Логи, профилирование и дампы
+*.log
+*.hprof
+hs_err_pid*
+
+# Файлы ОС (Linux, macOS, Windows)
+*~
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ключи подписи релизных сборок (никогда не храним в Git)
+*.jks
+*.keystore
